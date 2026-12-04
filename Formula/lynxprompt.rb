@@ -3,9 +3,9 @@
 
 class Lynxprompt < Formula
   desc "CLI for LynxPrompt - Generate AI IDE configuration files"
-  homepage "https://lynxprompt.geiser.cloud"
-  url "https://registry.npmjs.org/lynxprompt/-/lynxprompt-3.3.1.tgz"
-  sha256 "d8d50e4a6aa049af6ce9ae704becd13bee0d656642930066f9f3322dbe3927eb"
+  homepage "https://lynxprompt.com"
+  url "https://registry.npmjs.org/lynxprompt/-/lynxprompt-3.3.2.tgz"
+  sha256 "4ee26a3438df4d6d8a1beb2ca5ab9c881645536b85a814d146ef719074354155"
   license "AGPL-3.0-or-later"
 
   depends_on "node@22"
