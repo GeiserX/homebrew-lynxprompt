@@ -26,7 +26,7 @@ Use the full name. Homebrew 7 refuses `brew tap` followed by a bare `brew instal
 
 If you work from the terminal on a Mac, these pair well with the LynxPrompt CLI:
 
-- **[Raycast](https://raycast.com/?via=sergio-fernandez)** — a keyboard launcher for macOS, with script commands and AI chat for your everyday developer tasks; **10% off Raycast Pro**.
+- **[Raycast](https://raycast.com/?via=sergio-fernandez)** — a keyboard launcher for macOS: wrap the `lynxprompt` commands you run most in Raycast script commands and start them from the keyboard; **10% off Raycast Pro**.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
