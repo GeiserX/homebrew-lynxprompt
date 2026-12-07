@@ -22,17 +22,15 @@ Use the full name. Homebrew 7 refuses `brew tap` followed by a bare `brew instal
 
 [LynxPrompt](https://github.com/GeiserX/LynxPrompt), [lynxprompt-vscode](https://github.com/GeiserX/lynxprompt-vscode), [lynxprompt-action](https://github.com/GeiserX/lynxprompt-action), [lynxprompt-mcp](https://github.com/GeiserX/lynxprompt-mcp).
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you work from the terminal on a Mac, these pair well with the LynxPrompt CLI:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan.
-- Every other offer is on the [referrals hub](https://geiserx.github.io/referrals/).
+- **[Raycast](https://raycast.com/?via=sergio-fernandez)** — a keyboard launcher for macOS: wrap the `lynxprompt` commands you run most in Raycast script commands and start them from the keyboard; **10% off Raycast Pro**.
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
-
-A star on [GitHub](https://github.com/GeiserX/homebrew-lynxprompt) helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
