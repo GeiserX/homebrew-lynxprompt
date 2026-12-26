@@ -4,7 +4,7 @@ This repo is the public Homebrew tap for the LynxPrompt CLI (npm package `lynxpr
 
 ## The formula is generated
 
-Do not edit `Formula/lynxprompt.rb` here. For every release, the job `update-homebrew` in LynxPrompt's [`publish-cli.yml`](https://github.com/GeiserX/LynxPrompt/blob/main/.github/workflows/publish-cli.yml) writes the whole file again and pushes it to `main` as `Update lynxprompt to X.Y.Z`. An edit made here is lost at the next release. To change the description, the dependencies or the test, change the template in that job.
+Do not edit `Formula/lynxprompt.rb` here. For every stable release, the job `update-homebrew` in LynxPrompt's [`publish-cli.yml`](https://github.com/GeiserX/LynxPrompt/blob/main/.github/workflows/publish-cli.yml) writes the whole file again and pushes it to `main` as `Update lynxprompt to X.Y.Z`. An edit made here is lost the next time it runs. To change the description, the dependencies or the test, change the template in that job. The change reaches the tap with the next stable release. A prerelease, or a run for npm only, does not touch the formula.
 
 ## Files
 

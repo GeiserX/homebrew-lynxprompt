@@ -11,7 +11,7 @@ You will get an answer within 48 hours. Include what you found, how to reproduce
 
 ## Supported versions
 
-The tap holds one version of the CLI, the newest release. Only that version gets security updates. `brew update && brew upgrade lynxprompt` installs it.
+Only the newest stable release of the CLI gets security updates. `brew update && brew upgrade lynxprompt` installs the version that the tap holds. That is normally the newest one. To be sure, compare it with the [releases of LynxPrompt](https://github.com/GeiserX/LynxPrompt/releases).
 
 ## Other questions
 
