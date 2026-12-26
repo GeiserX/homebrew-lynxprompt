@@ -1,36 +1,18 @@
-# Security Policy
+# Security policy
 
-## Reporting Security Issues
+## Reporting a vulnerability
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+Please do not open a public issue for a security problem. Report it privately on GitHub:
 
-Instead, please use GitHub's private vulnerability reporting:
+- [Report a problem in this tap](https://github.com/GeiserX/homebrew-lynxprompt/security/advisories/new): the formula or the workflows.
+- [Report a problem in LynxPrompt](https://github.com/GeiserX/LynxPrompt/security/advisories/new): the CLI or the server.
 
-1. Go to the **Security** tab of this repository
-2. Click **"Report a vulnerability"**
-3. Fill out the form with details
+You will get an answer within 48 hours. Include what you found, how to reproduce it, and the output of `lynxprompt --version`.
 
-I will respond within **48 hours** and work with you to understand and address the issue.
+## Supported versions
 
-### What to Include
+The tap holds one version of the CLI, the newest release. Only that version gets security updates. `brew update && brew upgrade lynxprompt` installs it.
 
-- Type of issue (e.g., XSS, SQL injection, authentication bypass)
-- Full paths of affected source files
-- Step-by-step instructions to reproduce
-- Proof-of-concept or exploit code (if possible)
-- Impact assessment and potential attack scenarios
+## Other questions
 
-## Supported Versions
-
-Only the latest version receives security updates. Please always use the most recent release.
-
-## Security Best Practices for Contributors
-
-1. **Never commit secrets** — use environment variables
-2. **Validate all input** — especially from external sources
-3. **Keep dependencies updated** — Dependabot is enabled on this repo
-4. **Follow the principle of least privilege** in all code
-
-## Contact
-
-For security questions that aren't vulnerabilities, open a regular issue or reach out via the repository's Discussions tab.
+For a question about security that is not a vulnerability, open an [issue](https://github.com/GeiserX/homebrew-lynxprompt/issues).

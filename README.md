@@ -7,20 +7,25 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/homebrew-lynxprompt?style=flat-square" alt="License"></a>
 </p>
 
-Homebrew tap for the LynxPrompt CLI, which generates and syncs AI IDE configuration files (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/`) from a self-hostable platform.
+Homebrew tap for the [LynxPrompt](https://github.com/GeiserX/LynxPrompt) CLI, on macOS and Linux. The CLI copies the files that steer coding agents, such as `AGENTS.md`, `CLAUDE.md` and `.cursor/rules/`, between your projects and a LynxPrompt server. You can host that server yourself.
 
 ## Quick start
 
 ```bash
 brew install GeiserX/lynxprompt/lynxprompt
-lynxprompt wizard
+lynxprompt --help
 ```
 
-Use the full name. Homebrew 7 refuses `brew tap` followed by a bare `brew install lynxprompt` because the tap is not trusted yet; installing by full name trusts it, so `brew upgrade lynxprompt` works afterwards. Commands and options: [CLI reference](https://lynxprompt.geiser.cloud/docs/cli).
+Use the full name for the first install. Homebrew 7 does not trust a new tap, so it refuses a bare `brew install lynxprompt`, even after `brew tap`. The install by full name also trusts the formula, so `brew upgrade lynxprompt` works from then on.
+
+`lynxp` is a short name for the same program. The [npm page](https://www.npmjs.com/package/lynxprompt) of the CLI explains its commands.
 
 ## Related projects
 
-[LynxPrompt](https://github.com/GeiserX/LynxPrompt), [lynxprompt-vscode](https://github.com/GeiserX/lynxprompt-vscode), [lynxprompt-action](https://github.com/GeiserX/lynxprompt-action), [lynxprompt-mcp](https://github.com/GeiserX/lynxprompt-mcp).
+- [LynxPrompt](https://github.com/GeiserX/LynxPrompt): the server and the source of the CLI
+- [lynxprompt-vscode](https://github.com/GeiserX/lynxprompt-vscode): the VS Code extension
+- [lynxprompt-action](https://github.com/GeiserX/lynxprompt-action): the GitHub Action
+- [lynxprompt-mcp](https://github.com/GeiserX/lynxprompt-mcp): the MCP server for LynxPrompt 4.x. From 5.0.0 on, the CLI has its own: `npx -y lynxprompt mcp`
 
 ## Useful tools & discounts
 
