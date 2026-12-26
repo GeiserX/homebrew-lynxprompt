@@ -10,11 +10,16 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: formula-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   # LynxPrompt's publish-cli.yml rewrites Formula/lynxprompt.rb on every
   # release, so this runs on its push too and catches a bad generator.
   formula:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       HOMEBREW_NO_AUTO_UPDATE: '1'
       HOMEBREW_NO_INSTALL_CLEANUP: '1'

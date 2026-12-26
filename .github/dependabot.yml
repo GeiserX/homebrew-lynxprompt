@@ -4,7 +4,6 @@ updates:
     directory: /
     schedule:
       interval: monthly
-      day: monday
     open-pull-requests-limit: 10
     commit-message:
       prefix: ci
