@@ -2,10 +2,10 @@
 # frozen_string_literal: true
 
 class Lynxprompt < Formula
-  desc "CLI for LynxPrompt - Generate AI IDE configuration files"
+  desc "Keep, version and share the files that steer coding agents"
   homepage "https://lynxprompt.com"
-  url "https://registry.npmjs.org/lynxprompt/-/lynxprompt-4.1.0.tgz"
-  sha256 "d0fe6395e5b931e9aebd016e5496f04bbce7e2dbbfe48a189ab33e12fffded14"
+  url "https://registry.npmjs.org/lynxprompt/-/lynxprompt-5.0.0.tgz"
+  sha256 "806cc4685bb876b4615b05a90474a402cd76d1b96641b8ee5dcb0c7c0f9d10fa"
   license "AGPL-3.0-or-later"
 
   depends_on "node@22"
@@ -16,6 +16,6 @@ class Lynxprompt < Formula
   end
 
   test do
-    assert_match "LynxPrompt CLI", shell_output("#{bin}/lynxprompt --help")
+    assert_equal version.to_s, shell_output("#{bin}/lynxprompt --version").strip
   end
 end
