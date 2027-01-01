@@ -26,7 +26,7 @@ jobs:
       HOMEBREW_NO_INSTALL_CLEANUP: '1'
     steps:
       # Homebrew/actions has no release tags; pinned to a main commit.
-      - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f
+      - uses: Homebrew/actions/setup-homebrew@8cb84bb24421587dec8b6428eaff69339e71b29c
 
       # setup-homebrew trusts the tap; a new user's machine does not.
       - name: Untrust the tap
